@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Mavi Bulut Games — kendi oyunlarımız, tek çatı altında.">
+  <title>MAVİ BULUT GAMES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">MB</span><span>MAVİ BULUT <b>GAMES</b></span></a>
+    <a class="github-link" id="repoLink" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">BAĞIMSIZ OYUN STÜDYOSU</div>
+      <h1>Oyun dünyasına<br><span>bizim penceremiz.</span></h1>
+      <p>Üç özgün oyun. Tek merkez. Python kaynak kodu, Windows ve Pardus sürümleri burada.</p>
+      <a class="primary" href="#oyunlar">Oyunları keşfet <span>↓</span></a>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+
+    <section class="games-section" id="oyunlar">
+      <div class="section-head">
+        <div><div class="eyebrow">OYUN KÜTÜPHANESİ</div><h2>Bizim oyunlarımız</h2></div>
+        <span class="count">03 OYUN</span>
+      </div>
+      <div class="games-grid">
+        <article class="game-card red">
+          <div class="game-art art-doom"><span class="art-tag">AKSİYON • KORKU</span><div class="art-symbol">☄</div><div class="art-title">KIYAMET<br>MESAİSİ 3D</div></div>
+          <div class="card-body"><div class="card-meta">01 / KIYAMET SERİSİ</div><h3>KIYAMET MESAİSİ 3D</h3><p>Köyden AVM'ye uzanan dört bölgede yaratıklarla savaş. Tek oyunculu, aynı bilgisayarda iki oyunculu ve yerel ağ modu.</p><div class="tags"><span>3D raycasting</span><span>LAN</span><span>2 oyuncu</span></div><div class="downloads"><a class="download" data-game="kiyamet" data-platform="package">Tam paket: Python + Windows + Pardus (.zip)</a><a class="download secondary" data-game="kiyamet" data-platform="windows">Sadece Windows .exe</a><a class="download secondary" data-game="kiyamet" data-platform="linux">Sadece Pardus .deb</a></div></div>
+        </article>
+        <article class="game-card blue">
+          <div class="game-art art-sinsi"><span class="art-tag">GİZLİLİK • KOMEDİ</span><div class="art-symbol">◉</div><div class="art-title">SİNSİ<br>ÇOCUK 3D</div></div>
+          <div class="card-body"><div class="card-meta">02 / SİNSİ SERİSİ</div><h3>SİNSİ ÇOCUK 3D</h3><p>Okulda ve evde yakalanmadan görevleri tamamla. İki farklı oyun modu, karakterler ve saklanma mekaniği.</p><div class="tags"><span>2 oyun modu</span><span>Görevler</span><span>Gizlilik</span></div><div class="downloads"><a class="download" data-game="sinsi" data-platform="package">Tam paket: Python + Windows + Pardus (.zip)</a><a class="download secondary" data-game="sinsi" data-platform="windows">Sadece Windows .exe</a><a class="download secondary" data-game="sinsi" data-platform="linux">Sadece Pardus .deb</a></div></div>
+        </article>
+        <article class="game-card green">
+          <div class="game-art art-koy"><span class="art-tag">PSİKOLOJİK KORKU</span><div class="art-symbol">03:17</div><div class="art-title">KÖY:<br>03.17</div></div>
+          <div class="card-body"><div class="card-meta">03 / 03:17 DOSYALARI</div><h3>KÖY: 03.17</h3><p>Saat 03.17. Telefon çekmiyor, köyün ışıkları sönmüş. Eve dönmeye çalışırken köyün sırlarını keşfet.</p><div class="tags"><span>Tek oyunculu</span><span>Keşif</span><span>Psikolojik korku</span></div><div class="downloads"><a class="download" data-game="koy" data-platform="package">Tam paket: Python + Windows + Pardus (.zip)</a><a class="download secondary" data-game="koy" data-platform="windows">Sadece Windows .exe</a><a class="download secondary" data-game="koy" data-platform="linux">Sadece Pardus .deb</a></div></div>
+        </article>
+      </div>
+      <p class="release-note" id="releaseNote">İndirme paketleri hazırlanıyor. Yayınlandıklarında bu düğmeler aktif olacak.</p>
+    </section>
+    <section class="about">
+      <div class="eyebrow">MAVİ BULUT GAMES</div><h2>Küçük ekip, büyük hayaller.</h2>
+      <p>Bu sayfada yalnızca MAVİ BULUT GAMES tarafından geliştirilen üç oyun bulunur. Yeni sürümler ve indirmeler GitHub Releases üzerinden sunulur.</p>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> MAVİ BULUT GAMES</span><span>Üç oyun. Tek çatı.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
